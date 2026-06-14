@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Garments Manufacturing",
+  "description": "Premium industrial garments and apparel manufacturer in Bangladesh, showcasing state-of-the-art production lines, sustainable textile sewing, and export-quality apparel collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
